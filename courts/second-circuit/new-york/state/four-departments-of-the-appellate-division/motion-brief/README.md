@@ -9,8 +9,8 @@ Doc type `motion-brief` of court `nyappdiv` (folder: `courts/second-circuit/new-
 | `usage/FILED-EXAMPLE-motion-brief-3.pdf` | Notice of motion for a stay pending appeal with affirmation, First Department No. 2021-01099, Newman Ferrara (35 pp.) |
 | `usage/SOURCE.md` | URL, case, docket, filer, dates filed and retrieved, SHA-256 of each exemplar |
 | `usage/INPUT-motion-brief.md` | Transcription of exemplar 1 (the whole notice; an excerpt of the memorandum, see "Known gaps") |
-| `usage/INPUT-motion-brief-2.md` | Fictional, structurally different sample: Fourth Department, 14-point, no tables, three caption sides, relief items, block quotations, footnotes, headings to level 4, two signers |
-| `usage/OUTPUT-motion-brief.typst.pdf`, `usage/OUTPUT-motion-brief-2.typst.pdf` | `just render` of each INPUT |
+| `usage/INPUT-motion-brief-4.md` | Fictional, structurally different sample: Fourth Department, 14-point, no tables, three caption sides, relief items, block quotations, footnotes, headings to level 4, two signers |
+| `usage/OUTPUT-motion-brief.typst.pdf`, `usage/OUTPUT-motion-brief-4.typst.pdf` | `just render` of each INPUT |
 | `typst/main.typ` | Entry point (reads the sample named by `--input sample=`) |
 | `typst/nyappdiv-motion-brief.typ` | The template, `nyappdiv-motion-brief(meta, md)`. Patterns (headings, tables, footnotes, cross-engine line model) from this court's `reply-brief`; the layout of the papers from the motion exemplars |
 
