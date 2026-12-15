@@ -77,7 +77,7 @@ The court's `../rules.md` (NYAPPDIV-MOT-004, kind C) says that where motion pape
 
 ## Known gaps
 
-1. **Official render.** The committed OUTPUTs must be rendered with the pinned Times New Roman (data/render-pin.json). See the PR for the state of this on the contributing host.
+1. **Official render.** The committed OUTPUTs were rendered with the pinned Times New Roman 2.82 files (sha256 matching data/render-pin.json); `pdffonts` shows only embedded Times New Roman subsets.
 2. **Sample 1 is an excerpt.** The memorandum is transcribed in part (listed in `usage/SOURCE.md`); its footnotes are renumbered 1-3 (the filed ones are 6-8). The notice's text is in the frontmatter, so Gate 0 (which reads the markdown body) checks the memorandum's text, not the notice's.
 3. **Supporting affirmation, exhibits and proof of service** (1250.4(a)(2), (a)(3)) are separate papers and are not produced by this template.
 4. **Statement of Facts sub-headings** are numbered I., II. like points; exemplar 1 sets them as unnumbered bold capitals (tier 3, accepted).
